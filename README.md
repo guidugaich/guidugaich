@@ -1,6 +1,6 @@
-Hi there, I'm Gui. Software developer based in Brazil, always looking to learn and build cool stuff. I have a background in economics and finance and currently working as a back-end developer.
+Hi there, I'm Gui. Software developer based in Brazil, always looking to learn and build cool stuff. I have a background in economics and finance and currently working as a full-stack developer.
 
-My main technologies include Node.js, Javasciprt/Typescript, Python, SQL, AWS and I can easily learn new tech as needed.
+My main technologies include Node.js, Javasciprt/Typescript, Python, SQL, AWS and I can easily learn new tech as needed. Currently I am experimenting with AI Engineering, LLMs and agents.
 
 Get in touch with me:
 
